@@ -5,55 +5,6 @@ GUI erstellen mit WPF
 ---
 
 <!-- .slide: class="left" -->
-## Projektarbeit
-
-Das Projekt muss als reines Softwareprojekt mit einem Zeitaufwand von ca. 30
-Stunden ausgeführt werden. Es muss eine Projektdokumentation erstellt und
-abgegeben werden welche folgende Bestandteile beinhaltet:
-
-* Ziel der Anwendung
-* Aufbau der Anwendung
-* Dokumentation der Anwendung
-
-Die Anwendung muss beim Dozenten ausführbar sein. D.h. notwendige Abhängigkeiten (Datenbanken, Dateien, Konfiguration) mit abgeben.
-
----
-
-<!-- .slide: class="left" -->
-### Ziel der Projekte
-
-Bearbeitung einer programmiertechnischen Aufgaben- bzw. Fragestellung, die
-
-* Selbständig oder in der Gruppe (wird das Projekt in der Gruppe erarbeitet muss definiert werden wer für welchen Teil zuständig ist)
-* in der vorgegebenen Zeit
-* unter Berücksichtigung des Kenntnisstandes 
-
-bearbeitet wird.
-
----
-
-<!-- .slide: class="left" -->
-### Themenbereiche
-
-Die Themenbereiche für die Projektarbeit leiten sich ab
-
-* aus den Inhalten des Kurses
-* aus angrenzenden Themengebieten
-
-**Beispiele möglicher Projekte:**
-
-* Zeit (Stempelung)-Server und Client (Light-Version)
-* Projekt-Datenbank
-* Zeiterfassung- und Auswertung (Datenbank)
-* Passwort-Manager
-* Einfaches Dokumentenverwaltungssystem
-* Zeitmanagement
-* Reisekosten
-* ...
-
----
-
-<!-- .slide: class="left" -->
 ## UI-Frameworks
 
 * **Windows Forms (WinForms)**: Ein älteres, einfaches Framework, das häufig für kleine bis mittelgroße Anwendungen genutzt wird.

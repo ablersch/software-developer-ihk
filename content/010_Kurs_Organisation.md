@@ -64,7 +64,6 @@ Ablauf im Stundenplan ist nur ein grober Anhaltspunkt
 | Modul I - C# Grundlagen| 25 |
 | Modul II - C# Aufbau| 25 |
 | Modul III - C# GUI und Webanwendungen| 25 |
-| Modul IV - Projektarbeit | 25 |
 
 Note:
 * Modul I: Grundlagen C# Programmierung, If-Anweisung, Schleifen, Methoden
@@ -80,31 +79,3 @@ Note:
   * Code-Snippet schriftlich erstellen
   * Fragen bzw Ablauf eines Codekonstrukts beantworten bzw. beschreiben
   * Fehlersuche im Code
-* Projektarbeit
-  * Das gelernte in einem kleinen Projekt umsetzen
-
----
-
-<!-- .slide: class="left" -->
-## Projektarbeit
-
-Das Projekt muss als reines Softwareprojekt mit einem Zeitaufwand von ca. 30
-Stunden ausgeführt werden. Es muss eine Projektdokumentation erstellt und
-abgegeben werden welche folgende Bestandteile beinhaltet:
-
-* Ziel der Anwendung
-* Aufbau der Anwendung
-* Dokumentation der Anwendung
-
-Die Anwendung muss beim Dozenten ausführbar sein. D.h. notwendige Abhängigkeiten (Datenbanken, Dateien, Konfiguration) mit abgeben.
-
----
-
-<!-- .slide: class="left" -->
-### Ziel der Projekte
-
-Bearbeitung einer programmiertechnischen Aufgaben- bzw. Fragestellung, die
-
-* Selbständig oder in der Gruppe (wird das Projekt in der Gruppe erarbeitet muss definiert werden wer für welchen Teil zuständig ist)
-* in der vorgegebenen Zeit
-* unter Berücksichtigung des Kenntnisstandes bearbeitet wird.
