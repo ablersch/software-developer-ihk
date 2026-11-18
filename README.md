@@ -26,6 +26,14 @@ Optimiert für Chrome!
 * `css/`, `js/`: eigene Styles, Kopfzeile und Syntax-Themes
 * `node_modules/reveal.js`: reveal.js (npm-Abhängigkeit, Version in `package.json`)
 
+## Übungen freischalten
+
+Die Ordner in `exercises/` sind standardmäßig nicht im Repository (siehe `.gitignore`). Zum Freischalten:
+
+1. In der `.gitignore` unter `exercises/*` eine Zeile mit dem Ordnernamen ergänzen, z. B. `!exercises/Uebung_01_Umrechnung/`
+2. `git status` prüfen: Es dürfen nur die gewünschten Dateien erscheinen
+3. Committen und pushen
+
 ## Inhalt
 
 * Kurs Organisation
