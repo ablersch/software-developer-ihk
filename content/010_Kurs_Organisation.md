@@ -56,21 +56,6 @@ Ablauf im Stundenplan ist nur ein grober Anhaltspunkt
 
 ---
 
-<!-- .slide: class="left"-->
-## Module
-
-| Modul | Punkte |
-|---------------------------------------------------------------------------|------------|
-| Modul I - C# Grundlagen| 25 |
-| Modul II - C# Aufbau| 25 |
-| Modul III - C# GUI und Webanwendungen| 25 |
-
-Note:
-* Modul I: Grundlagen C# Programmierung, If-Anweisung, Schleifen, Methoden
-* Modul II: Objektorientierung, Vererbungen, Listen, LINQ, Dateioperationen
-* Modul III: GUI mit WPF, Systemprozesse, API, SQL, eigene Wünsche?
----
-
 <!-- .slide: class="left" -->
 ## Prüfungen
 
