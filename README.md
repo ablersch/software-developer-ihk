@@ -1,6 +1,6 @@
 # Software Developer IHK
 
-Diese Repository beinhaltet die Unterlagen für den Kurs **Software Developer IHK** (C# Grundlagen, Grundlagen Teil 2 und Aufbau) als eine reveal.js-Präsentation.
+Diese Repository beinhaltet die Unterlagen für den Kurs **Software Developer IHK**.
 
 ## Material
 
@@ -22,9 +22,8 @@ Optimiert für Chrome!
 * `index.html`: die Präsentation, bindet alle Markdown-Dateien aus `content/` der Reihe nach ein
 * `content/`: Folieninhalte als Markdown (die Nummerierung bestimmt die Reihenfolge)
 * `images/`, `docs/`: Bilder und Diagramme
-* `exercises/`, `examples/`, `project_work/`: Übungen, Beispiele und Projektarbeit
+* `exercises/`, `examples/`: Übungen und Beispiele
 * `dist/`, `plugin/`, `css/`, `js/`: reveal.js
-* `Stundenplan_SoftwareDeveloper.pdf`: Stundenplan, verlinkt in der Präsentation
 
 ## Inhalt
 
