@@ -58,3 +58,7 @@ Optimiert für Chrome!
 * SQL mit Entity Framework
 
 Mit Übungsaufgaben zu den einzelnen Themen.
+
+## Lizenz
+
+Erstellt von Andreas Blersch. Lizenziert unter [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de), siehe `LICENSE`.
