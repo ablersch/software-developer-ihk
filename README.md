@@ -13,9 +13,9 @@ Optimiert für Chrome!
 
 * Installiere [Node.js](https://nodejs.org/en/)
 * Clone repository
-* Starte `npm install` um alle Abhängigkeiten zu installieren
-* Starte `npm run build` um die Präsentation im `dist` Ordner zu erstellen
-* Starte `npm start` während der Inhaltserstellung um einen lokalen Entwicklungsserver zu starten
+* Starte `npm install` um alle Abhängigkeiten zu installieren (reveal.js kommt als npm-Paket)
+* Starte `npm start` um einen lokalen Webserver zu starten und die Präsentation zu öffnen
+* Veröffentlicht wird per GitHub Actions (`.github/workflows/pages.yml`) auf GitHub Pages
 
 ## Aufbau
 
@@ -23,7 +23,8 @@ Optimiert für Chrome!
 * `content/`: Folieninhalte als Markdown (die Nummerierung bestimmt die Reihenfolge)
 * `images/`, `docs/`: Bilder und Diagramme
 * `exercises/`, `examples/`: Übungen und Beispiele
-* `dist/`, `plugin/`, `css/`, `js/`: reveal.js
+* `css/`, `js/`: eigene Styles, Kopfzeile und Syntax-Themes
+* `node_modules/reveal.js`: reveal.js (npm-Abhängigkeit, Version in `package.json`)
 
 ## Inhalt
 

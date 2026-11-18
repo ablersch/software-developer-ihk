@@ -1,8 +1,11 @@
-var header = $('#header').html();
-if (window.location.search.match(/print-pdf/gi)) {
-  Reveal.addEventListener('ready', function(event) {
-    $('.slide-background').append(header);
+// Kopf- und Fusszeile aus dem versteckten #header einfuegen
+const header = document.getElementById('header').innerHTML;
+const isPrint = /print-pdf|view=print/i.test(window.location.search);
+
+if (isPrint) {
+  Reveal.on('ready', () => {
+    document.querySelectorAll('.slide-background').forEach((bg) => bg.insertAdjacentHTML('beforeend', header));
   });
 } else {
-  $('div.reveal').append(header);
+  document.querySelector('div.reveal').insertAdjacentHTML('beforeend', header);
 }
