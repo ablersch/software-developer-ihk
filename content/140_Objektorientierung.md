@@ -5,14 +5,6 @@ Klassen, Objekte und Instanzen
 ---
 
 <!-- .slide: class="left" -->
-## Kurs Organisation
-
-* [Skript und Übungen](https://github.com/ablersch/software-developer-ihk-modul-2) von GitHub (https://github.com/ablersch)
-* [Stundenplan](https://ablersch.github.io/software-developer-ihk/Stundenplan_SoftwareDeveloper.pdf)
-
----
-
-<!-- .slide: class="left" -->
 ## Was ist Objektorientierung
 
 Objektorientierung (OO) ist ein Programmierparadigma, das darauf abzielt, Programme in Form von Objekten zu strukturieren, die Daten (Eigenschaften) und Verhalten (Methoden) kombinieren. 

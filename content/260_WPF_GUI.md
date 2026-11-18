@@ -5,14 +5,6 @@ GUI erstellen mit WPF
 ---
 
 <!-- .slide: class="left" -->
-## Kurs Organisation
-
-* [Skript und Übungen](https://github.com/ablersch/software-developer-ihk-modul-3) von GitHub (https://github.com/ablersch)
-* [Stundenplan](https://ablersch.github.io/software-developer-ihk/Stundenplan_SoftwareDeveloper.pdf)
-
----
-
-<!-- .slide: class="left" -->
 ## Projektarbeit
 
 Das Projekt muss als reines Softwareprojekt mit einem Zeitaufwand von ca. 30

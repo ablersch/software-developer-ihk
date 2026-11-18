@@ -55,6 +55,5 @@ Optimiert für Chrome!
 * WPF
 * API's und Webservices
 * SQL mit Entity Framework
-* Prozesse
 
 Mit Übungsaufgaben zu den einzelnen Themen.
