@@ -10,9 +10,12 @@
 *.sln.docstates
 
 # Uebungen: standardmaessig NICHT veroeffentlicht (Whitelist).
-# Zum Freischalten eine Zeile mit dem Ordnernamen ergaenzen, z. B.:
+# Schritt 1 - Uebung freischalten (aber ohne Loesung), Zeile ergaenzen, z. B.:
 #   !exercises/Uebung_01_Umrechnung/
+# Schritt 2 - spaeter die Loesung freischalten, Zeile ergaenzen, z. B.:
+#   !exercises/Uebung_01_Umrechnung/Loesung_1/
 exercises/*
+exercises/*/Loesung_*/
 
 # alte nicht mehr genutzte Uebungen
 old*

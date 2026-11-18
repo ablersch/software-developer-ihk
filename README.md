@@ -28,11 +28,12 @@ Optimiert für Chrome!
 
 ## Übungen freischalten
 
-Die Ordner in `exercises/` sind standardmäßig nicht im Repository (siehe `.gitignore`). Zum Freischalten:
+Die Ordner in `exercises/` sind standardmäßig nicht im Repository, die Lösungen (`Loesung_*`) auch dann nicht, wenn die Übung freigegeben ist (siehe `.gitignore`). Die Freischaltung geschieht in zwei Schritten:
 
-1. In der `.gitignore` unter `exercises/*` eine Zeile mit dem Ordnernamen ergänzen, z. B. `!exercises/Uebung_01_Umrechnung/`
-2. `git status` prüfen: Es dürfen nur die gewünschten Dateien erscheinen
-3. Committen und pushen
+1. **Übung freischalten:** In der `.gitignore` unter `exercises/*/Loesung_*/` eine Zeile ergänzen, z. B. `!exercises/Uebung_01_Umrechnung/`
+2. **Lösung freischalten (nach der Übung):** Eine weitere Zeile ergänzen, z. B. `!exercises/Uebung_01_Umrechnung/Loesung_1/`
+
+Danach `git status` prüfen (es dürfen nur die gewünschten Dateien erscheinen), committen und pushen.
 
 ## Inhalt
 
