@@ -59,7 +59,7 @@ Ablauf im Stundenplan ist nur ein grober Anhaltspunkt
 <!-- .slide: class="left" -->
 ## Prüfungen
 
-* Nach den ersten drei Modulen erfolgt je eine schriftliche Prüfung
+* Es erfolgen drei schriftliche Prüfungen
   * Multiple-choice Fragen
   * Code-Snippet schriftlich erstellen
   * Fragen bzw Ablauf eines Codekonstrukts beantworten bzw. beschreiben
