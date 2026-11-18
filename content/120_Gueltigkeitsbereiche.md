@@ -5,7 +5,7 @@ Wo ist eine Variable gültig?
 ---
 
 <!-- .slide: class="left" -->
-## Gültigkeitsbereiche von Variablen
+## Geltungsbereich
 
 **Eine Variable steht immer nur innerhalb ihres Geltungsbereichs zur Verfügung.**
 

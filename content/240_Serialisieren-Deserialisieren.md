@@ -5,7 +5,7 @@ Daten umwandeln
 ---
 
 <!-- .slide: class="left" -->
-## Serialisieren und Deserialisieren
+## Was ist Serialisieren und Deserialisieren?
 
 Beim Serialisieren und Deserialisieren von JSON in C\# geht es darum, Daten zwischen Objekten in einem Programm und JSON-Daten umzuwandeln. 
 

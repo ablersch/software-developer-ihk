@@ -5,7 +5,7 @@ Datenstrukturen zum speichern und verwalten von Daten.
 ---
 
 <!-- .slide: class="left" -->
-## Auflistungen
+## Was sind Collections?
 
 Collections sind Datenstrukturen, die das Speichern, Verwalten und Durchsuchen von Objekten auf effiziente und benutzerfreundliche Weise ermöglichen. Es gibt verschiedene Arten von Collections, die jeweils für unterschiedliche Anwendungsfälle optimiert sind.
 

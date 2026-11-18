@@ -5,7 +5,7 @@ Was sind Methoden? Warum soll man Methoden benutzen?
 ---
 
 <!-- .slide: class="left" -->
-## Methoden
+## Was sind Methoden?
 
 **Warum Methoden verwenden?**
 
