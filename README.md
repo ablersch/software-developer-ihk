@@ -26,15 +26,6 @@ Optimiert für Chrome!
 * `css/`, `js/`: eigene Styles, Kopfzeile und Syntax-Themes
 * `node_modules/reveal.js`: reveal.js (npm-Abhängigkeit, Version in `package.json`)
 
-## Übungen freischalten
-
-Die Ordner in `exercises/` sind standardmäßig nicht im Repository, die Lösungen (`Loesung_*`) auch dann nicht, wenn die Übung freigegeben ist (siehe `.gitignore`). Die Freischaltung geschieht in zwei Schritten:
-
-1. **Übung freischalten:** In der `.gitignore` unter `exercises/*/Loesung_*/` eine Zeile ergänzen, z. B. `!exercises/Uebung_01_Umrechnung/`
-2. **Lösung freischalten (nach der Übung):** Eine weitere Zeile ergänzen, z. B. `!exercises/Uebung_01_Umrechnung/Loesung_1/`
-
-Danach `git status` prüfen (es dürfen nur die gewünschten Dateien erscheinen), committen und pushen.
-
 ## Inhalt
 
 * Kurs Organisation

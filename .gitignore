@@ -10,12 +10,12 @@
 *.sln.docstates
 
 # Uebungen: standardmaessig NICHT veroeffentlicht (Whitelist).
-# Schritt 1 - Uebung freischalten (aber ohne Loesung), Zeile ergaenzen, z. B.:
-#   !exercises/Uebung_01_Umrechnung/
-# Schritt 2 - spaeter die Loesung freischalten, Zeile ergaenzen, z. B.:
-#   !exercises/Uebung_01_Umrechnung/Loesung_1/
+# Anleitung zur Freischaltung: siehe INTERN.md (lokal, nicht im Repository)
 exercises/*
 exercises/*/Loesung_*/
+
+# Interne Notizen (nicht veroeffentlichen)
+INTERN.md
 
 # alte nicht mehr genutzte Uebungen
 old*
